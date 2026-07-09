@@ -129,3 +129,7 @@ body {
 .experience-ul ul li:first-child+li+li {
     list-style-image: url('../img/portret.png');
 }
+
+.experience-ul ul li:first-child+li+li+li {
+    list-style-image: url('../img/my-experience/lecturer.png');
+}
