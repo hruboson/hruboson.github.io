@@ -119,17 +119,21 @@ body {
 }
 
 .experience-ul ul li:first-child {
-    list-style-image: url('../img/my-experience/imperialmedia.png');
+    list-style-image: url('../img/my-experience/lussk.png');
 }
 
 .experience-ul ul li:first-child+li {
-    list-style-image: url('../img/my-experience/vlado.png');
+    list-style-image: url('../img/my-experience/imperialmedia.png');
 }
 
 .experience-ul ul li:first-child+li+li {
-    list-style-image: url('../img/portret.png');
+    list-style-image: url('../img/my-experience/vlado.png');
 }
 
 .experience-ul ul li:first-child+li+li+li {
+    list-style-image: url('../img/portret.png');
+}
+
+.experience-ul ul li:first-child+li+li+li+li {
     list-style-image: url('../img/my-experience/lecturer.png');
 }
