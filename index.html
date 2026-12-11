@@ -1,417 +1,391 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<!-- Add link http://www.kulicky.com/statistiky-hrace.php?id=1508-->
+	<!-- Add link http://www.kulicky.com/statistiky-hrace.php?id=1508-->
 
-<head>
-	<!-- Google tag (gtag.js) -->
-	<script async src="https://www.googletagmanager.com/gtag/js?id=G-E6X7JBL08P"></script>
-	<script>
-		window.dataLayer = window.dataLayer || [];
-		function gtag() { dataLayer.push(arguments); }
-		gtag('js', new Date());
+	<head>
+		<!-- Google tag (gtag.js) -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-E6X7JBL08P"></script>
+		<script>
+			window.dataLayer = window.dataLayer || [];
+			function gtag() {
+				dataLayer.push(arguments);
+			}
+			gtag("js", new Date());
 
-		gtag('config', 'G-E6X7JBL08P');
-	</script>
+			gtag("config", "G-E6X7JBL08P");
+		</script>
 
-	<title>Ondřej Hruboš</title>
+		<title>Ondřej Hruboš</title>
 
-	<!-- Description and title meta tags -->
-	<meta charset="UTF-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description"
-		content="Welcome to my personal portfolio website. I'm a highly organized and friendly developer with extensive experience, which I bring to every project. Currently studying at Brno University of Technology, Faculty of Informational Technologies.">
-	<meta name="title" content="Ondřej Hruboš - personal portfolio website">
-	<meta name="keywords"
-		content="ondrej hrubos, hrubos ondrej, hrubos, Ondřej Hruboš, Hruboš Ondřej, Hruboš, developer, programmer, backend, frontend, freelance, Memviz, ExoEngine, RKO, Wordpunk, website, portfolio, personal, C/C++, C, C++, PHP, web development">
+		<!-- Description and title meta tags -->
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Welcome to my personal portfolio website. I'm a highly organized and friendly developer with extensive experience, which I bring to every project. Currently studying at Brno University of Technology, Faculty of Informational Technologies."
+		/>
+		<meta name="title" content="Ondřej Hruboš - personal portfolio website" />
+		<meta
+			name="keywords"
+			content="ondrej hrubos, hrubos ondrej, hrubos, Ondřej Hruboš, Hruboš Ondřej, Hruboš, developer, programmer, backend, frontend, freelance, Memviz, ExoEngine, RKO, Wordpunk, website, portfolio, personal, C/C++, C, C++, PHP, web development"
+		/>
 
-	<link rel="icon" type="image/x-icon" href="/img/logo-courier-sm.ico">
+		<link rel="icon" type="image/x-icon" href="/img/logo-courier-sm.ico" />
 
-	<!-- linkedin -->
-	<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+		<!-- linkedin -->
+		<script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
 
-	<!--------------------
-	-------- LIBS --------
-	--------------------->
+		<!--------------------
+		-------- LIBS --------
+		--------------------->
 
-	<!--
-	inlude local bootstrap 5.2
-	to change bootstrap settings, modify bootstrap/scss/_files.scss
-	more at https://getbootstrap.com/docs/5.2/customize/overview/
-	-->
-	<link href="lib/bootstrap/scss/bootstrap.min.css" rel="stylesheet">
+		<!--
+		inlude local bootstrap 5.2
+		to change bootstrap settings, modify bootstrap/scss/_files.scss
+		more at https://getbootstrap.com/docs/5.2/customize/overview/
+		-->
+		<link href="lib/bootstrap/scss/bootstrap.min.css" rel="stylesheet" />
 
-	<!-- pattern css -->
-	<link href="lib/patterncss/pattern.min.css" rel="stylesheet">
+		<!-- pattern css -->
+		<link href="lib/patterncss/pattern.min.css" rel="stylesheet" />
 
-	<!-- rellax js (currently not using) -->
-	<!--script type="text/javascript" src="lib/rellax/rellax.min.js"></script-->
+		<!-- rellax js (currently not using) -->
+		<!--script type="text/javascript" src="lib/rellax/rellax.min.js"></script-->
 
-	<!-- iconify -->
-	<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+		<!-- iconify -->
+		<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
 
-	<!-- hover -->
-	<link href="lib/hover/hover-min.css" rel="stylesheet" media="all">
+		<!-- hover -->
+		<link href="lib/hover/hover-min.css" rel="stylesheet" media="all" />
 
-	<!-- slick -->
-	<link href="lib/slick-1.8.1/slick/slick.css" type="text/css" rel="stylesheet">
-	<link rel="stylesheet" type="text/css" href="lib/slick-1.8.1/slick/slick-theme.css">
+		<!-- slick -->
+		<link href="lib/slick-1.8.1/slick/slick.css" type="text/css" rel="stylesheet" />
+		<link rel="stylesheet" type="text/css" href="lib/slick-1.8.1/slick/slick-theme.css" />
 
-	<!-- fancybox -->
-	<script src="lib/fancybox/fancybox.umd.js"></script>
-	<link rel="stylesheet" href="lib/fancybox/fancybox.css" />
+		<!-- fancybox -->
+		<script src="lib/fancybox/fancybox.umd.js"></script>
+		<link rel="stylesheet" href="lib/fancybox/fancybox.css" />
 
-	<!--
-	custom js and css
-	-->
-	<link href="css/main.css" rel="stylesheet">
-	<link href="css/progress-bar.css" rel="stylesheet">
+		<!-- custom js and css -->
+		<link href="css/main.css" rel="stylesheet" />
+		<link href="css/progress-bar.css" rel="stylesheet" />
+	</head>
 
-</head>
-
-<body>
-	<div class="container">
-		<nav class="navbar navbar-expand-sm navbar-light bg-transparent pt-1 pt-sm-1 pt-md-3 pt-lg-3 pt-xl-3">
-			<div class="container">
-				<a class="navbar-brand bg-secondary lh-1 px-1 hvr-underline-from-left" href="./disc/black-disc.html">Ondřej Hruboš</a>
-				<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-					data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-					aria-expanded="false" aria-label="Toggle navigation">
-					<span class="navbar-toggler-icon"></span>
-				</button>
-				<div class="collapse navbar-collapse" id="navbarSupportedContent">
-					<ul class="navbar-nav ms-auto mb-2 mb-md-0 mb-lg-0 d-flex flex-row pt-2 pb-1">
-						{<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span>
-						<li class="nav-item ps-0 ps-sm-2 ps-md-2 ps-lg-2 ps-xl-2 pe-2">
-							<a class="" href="https://www.github.com/hruboson">
-								<iconify-icon icon="ri:github-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://www.linkedin.com/in/hruboson/">
-								<iconify-icon icon="ri:linkedin-box-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://www.reddit.com/user/Shiftoss">
-								<iconify-icon icon="ri:reddit-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a rel="me" href="https://techhub.social/@hruboson">
-								<iconify-icon icon="ri:mastodon-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://superspl.at/user/hruboson">
-								<iconify-icon icon="ri:box-3-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://pcpartpicker.com/b/t4K323">
-								<iconify-icon icon="ph:desktop-tower-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://monkeytype.com/profile/shiftoss">
-								<iconify-icon icon="bi:keyboard-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://osu.ppy.sh/users/9168943">
-								<iconify-icon icon="ri:record-circle-line" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://humanbenchmark.com/users/61a7ac257487eb00082f3ec8">
-								<iconify-icon icon="ri:flashlight-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="https://www.csfd.cz/uzivatel/892394-shiftoss/o-mne/">
-								<iconify-icon icon="at-icons:film" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item pe-2">
-							<a class="" href="http://tonedeaftest.com/results?r=P166FD79">
-								<iconify-icon icon="ri:music-2-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
-							<a class="" href="https://www.16personalities.com/profiles/5dfe1eb7a682f">
-								<iconify-icon icon="ri:user-fill" class="lh-25"></iconify-icon>
-							</a>
-						</li>
-						<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
-							<a class="" href="https://www.youtube.com/channel/UCwCQ4LQ-gt0uQWHXE1Zf_rA" target="_blank">
-								<img src="img/drone-icon.ico" alt="D" style="height: 20px;">
-							</a>
-						</li>
-						<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span>}
-					</ul>
-				</div>
-			</div>
-		</nav>
-		<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
-			<div
-				class="ms-auto col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 order-0 order-sm-0 order-md-0 order-lg-0 order-xl-0">
-				<div class="text-start text-sm-start text-md-end text-lg-end text-xl-end">
-					<div class="h1 text-white">Who am I</div>
-				</div>
-			</div>
-			<div
-				class="me-auto col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 order-2 order-1 order-sm-1 order-md-1 order-lg-1 order-xl-1">
-				<p style="text-align: justify;">
-					I'm a highly organized and friendly developer with extensive experience, which I bring to every
-					project. I've been involved in this field since
-					primary school when I first learned HTML and CSS to create visually appealing websites (<a
-						href="http://nyc.4fan.cz/" class="text-muted">My very first website</a>). I
-					graduated with honors from a high school specializing in IT, and to further expand my knowledge, I
-					decided to pursue studies at <a href="https://www.fit.vut.cz/.en" target="_blank">FIT@BUT</a>, where I 
-					recently earned a Bachelor's degree. 
-					To further pursue my studies, I enrolled in the <a href="https://fai.utb.cz/en/" target="_blank">FAI@UTB</a>, where I am working toward a master’s qualification. 
-					I'm always open to new ideas, eager to learn new 
-					technologies, and dedicated to improving my skills. Programming is my greatest passion, regardless 
-					of the field, and I've successfully completed numerous <a href="#projects">solo</a> and team projects.
-				</p>
-			</div>
-		</div>
-		<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
-			<div
-				class="me-auto col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 order-0 order-sm-0 order-md-1 order-lg-1 order-xl-1">
-				<div class="h1 text-start">What I do</div>
-			</div>
-			<div
-				class="ms-auto col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 order-1 order-sm-1 order-md-0 order-lg-0 order-xl-0">
-				<p style="text-align: justify;">
-					I mainly focus on back-end programming, but I also have some experience in front-end. I have
-					used many different programming languages, mostly <b>C/C++</b>, <b>PHP</b>, <b>Python</b>, or
-					<b>JavaScript</b>. The main focus of my work involves the creation of websites and desktop applications.
-					I'm constantly trying to find innovative approaches. I actively seek out fresh styles to ensure originality in every
-					aspect.
-				</p>
-			</div>
-		</div>
-		<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
-			<div class="row justify-content-center pb-3">
-				<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
-					<figure class="text-center">
-						<blockquote class="blockquote">
-							<p>Programming is a puzzle in which you are both the creator and the solver.</p>
-						</blockquote>
-						<figcaption class="blockquote-footer">
-							<cite title="Thought food">A thought I keep reminding myself of.</cite>
-						</figcaption>
-					</figure>
-				</div>
-			</div>
-		</div>
-		<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
-			<div class="row justify-content-center pb-3">
-				<div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
-					<div class="h4 text-center border-2 border-bottom border-warning pb-1 mb-4">Education</div>
-					<div class="ps-5 education-ul">
-						<ul class="list-unstyled ps-5">
-							<li>
-								<p>
-									UTB FAI
-									<span class="text-muted text-small">
-										2025-2027<br>
-										Tomas Bata University in Zlin - Faculty of Applied Informatics.
-										Currently studying towards a master's degree.
-									</span>
-								</p>
+	<body>
+		<div class="container">
+			<nav class="navbar navbar-expand-sm navbar-light bg-transparent pt-1 pt-sm-1 pt-md-3 pt-lg-3 pt-xl-3">
+				<div class="container">
+					<a class="navbar-brand bg-secondary lh-1 px-1 hvr-underline-from-left" href="./disc/black-disc.html">Ondřej Hruboš</a>
+					<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="navbar-toggler-icon"></span>
+					</button>
+					<div class="collapse navbar-collapse" id="navbarSupportedContent">
+						<ul class="navbar-nav ms-auto mb-2 mb-md-0 mb-lg-0 d-flex flex-row pt-2 pb-1">
+							{<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span>
+							<li class="nav-item ps-0 ps-sm-2 ps-md-2 ps-lg-2 ps-xl-2 pe-2">
+								<a class="" href="https://www.github.com/hruboson">
+									<iconify-icon icon="ri:github-fill" class="lh-25"></iconify-icon>
+								</a>
 							</li>
-							<li>
-								<p>
-									VUT FIT
-									<span class="text-muted text-small">
-										2022-2025<br>
-										Brno Universtiy of Technology - Faculty of Information Technologies. 
-										Graduated with Bachelors degree, <em>BSc</em>.
-									</span>
-								</p>
+							<li class="nav-item pe-2">
+								<a class="" href="https://www.linkedin.com/in/hruboson/">
+									<iconify-icon icon="ri:linkedin-box-fill" class="lh-25"></iconify-icon>
+								</a>
 							</li>
-							<li>
-								<p>
-									OAUH IT<br>
-									<span class="text-muted text-small">
-										2018-2022<br>
-										High school focused on Information Technologies. Finished with a
-										school&NoBreak;-&NoBreak;leaving exam.</span>
-								</p>
+							<li class="nav-item pe-2">
+								<a class="" href="https://www.reddit.com/user/Shiftoss">
+									<iconify-icon icon="ri:reddit-fill" class="lh-25"></iconify-icon>
+								</a>
 							</li>
-							<li class="pb-2">
-								<p>
-									Cisco NDG Linux Essentials
-									<span class="text-muted text-small">
-										Linux course by Cisco. Acquired during high-school.
-									</span>
-								</p>
+							<li class="nav-item pe-2">
+								<a rel="me" href="https://techhub.social/@hruboson">
+									<iconify-icon icon="ri:mastodon-fill" class="lh-25"></iconify-icon>
+								</a>
 							</li>
-							<li class="pb-2">
-								<p>
-									edhouse python course
-									<span class="text-muted text-small">
-										Python course organized by edhouse in Uherské Hradiště for high school students.
-									</span>
-								</p>
+							<li class="nav-item pe-2">
+								<a class="" href="https://superspl.at/user/hruboson">
+									<iconify-icon icon="ri:box-3-fill" class="lh-25"></iconify-icon>
+								</a>
 							</li>
-							<li>
-								<p>
-									Latvian Quantum Initiative workshop
-									<span class="text-muted text-small">
-										Day-long workshop focused on making games with python using quantum concepts,
-										lead by Assoc. Prof. Abuzer Yakaryilmaz.<a
-											href="certificates/python-quantum-hrubos.pdf" target="_blank"><sup><iconify-icon icon="ri:verified-badge-fill"></iconify-icon></sup></a>
-									</span>
-								</p>
+							<li class="nav-item pe-2">
+								<a class="" href="https://pcpartpicker.com/b/t4K323">
+									<iconify-icon icon="ph:desktop-tower-fill" class="lh-25"></iconify-icon>
+								</a>
 							</li>
+							<li class="nav-item pe-2">
+								<a class="" href="https://monkeytype.com/profile/shiftoss">
+									<iconify-icon icon="bi:keyboard-fill" class="lh-25"></iconify-icon>
+								</a>
+							</li>
+							<li class="nav-item pe-2">
+								<a class="" href="https://osu.ppy.sh/users/9168943">
+									<iconify-icon icon="ri:record-circle-line" class="lh-25"></iconify-icon>
+								</a>
+							</li>
+							<li class="nav-item pe-2">
+								<a class="" href="https://humanbenchmark.com/users/61a7ac257487eb00082f3ec8">
+									<iconify-icon icon="ri:flashlight-fill" class="lh-25"></iconify-icon>
+								</a>
+							</li>
+							<li class="nav-item pe-2">
+								<a class="" href="https://www.csfd.cz/uzivatel/892394-shiftoss/o-mne/">
+									<iconify-icon icon="at-icons:film" class="lh-25"></iconify-icon>
+								</a>
+							</li>
+							<li class="nav-item pe-2">
+								<a class="" href="http://tonedeaftest.com/results?r=P166FD79">
+									<iconify-icon icon="ri:music-2-fill" class="lh-25"></iconify-icon>
+								</a>
+							</li>
+							<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
+								<a class="" href="https://www.16personalities.com/profiles/5dfe1eb7a682f">
+									<iconify-icon icon="ri:user-fill" class="lh-25"></iconify-icon>
+								</a>
+							</li>
+							<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
+								<a class="" href="https://www.youtube.com/channel/UCwCQ4LQ-gt0uQWHXE1Zf_rA" target="_blank">
+									<img src="img/drone-icon.ico" alt="D" style="height: 20px" />
+								</a>
+							</li>
+							<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span
+							>}
 						</ul>
 					</div>
 				</div>
-				<div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
-					<div class="h4 text-center border-2 border-bottom border-warning pb-1 mb-4">Past work experience
-					</div>
-					<div class="ps-5 experience-ul">
-						<ul class="list-unstyled ps-5">
-							<li>
-								<p>
-									Lussk<br>
-									<span class="text-muted text-small">
-									<b>Web Developer & E-commerce Administrator</b><br>
-									Developed and maintained websites using HTML, CSS and JavaScript. 
-									Managed the company's e-shop and provided technical support.</span>
-								</p>
-							</li>
-							<li>
-								<p>
-									ImperialMedia<br>
-									<span class="text-muted text-small">
-										<b>Apprenticeship</b><br>
-										Focused on web back-end development in PHP. Developed Wordpress plugin for
-										generating xml from WooCommerce product data.</span>
-								</p>
-							</li>
-
-							<li class="pb-2">
-								<p>
-									Vlado design
-									<span class="text-muted text-small">
-										<b>Part time job</b><br>
-										Worked with the Drupal CMS. Web design in pure HTML and CSS. Also as graphic
-										designer (Photoshop, InDesign).
-									</span>
-								</p>
-							</li>
-							<li>
-								<p>
-									Freelance
-									<span class="text-muted text-small">
-										Many different projects including complex web systems, microsites, applications
-										and
-										more.
-										See <a href="#projects">My recent projects</a> section on this site for more
-										info.
-									</span>
-								</p>
-							</li>
-							<li>
-								<p>
-									Lecturer
-									<span class="text-muted text-small">
-										Taught a 6-month Python course for beginners and a week-long crash course for Java. Developed my own teaching materials and excercises.
-									</span>
-								</p>
-							</li>
-						</ul>
+			</nav>
+			<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
+				<div class="ms-auto col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 order-0 order-sm-0 order-md-0 order-lg-0 order-xl-0">
+					<div class="text-start text-sm-start text-md-end text-lg-end text-xl-end">
+						<div class="h1 text-white">Who am I</div>
 					</div>
 				</div>
-				<div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
-					<div class="h4 text-center border-2 border-bottom border-warning pb-1 mb-4">Skills
+				<div class="me-auto col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 order-2 order-1 order-sm-1 order-md-1 order-lg-1 order-xl-1">
+					<p style="text-align: justify">
+						I'm a highly organized and friendly developer with extensive experience, which I bring to every project. I've been involved in this field since primary school when I first learned HTML and CSS to create visually
+						appealing websites (<a href="http://nyc.4fan.cz/" class="text-muted">My very first website</a>). I graduated with honors from a high school specializing in IT, and to further expand my knowledge, I decided to pursue
+						studies at <a href="https://www.fit.vut.cz/.en" target="_blank">FIT@BUT</a>, where I recently earned a Bachelor's degree. To further pursue my studies, I enrolled in the
+						<a href="https://fai.utb.cz/en/" target="_blank">FAI@UTB</a>, where I am working toward a master’s qualification. I'm always open to new ideas, eager to learn new technologies, and dedicated to improving my skills.
+						Programming is my greatest passion, regardless of the field, and I've successfully completed numerous <a href="#projects">solo</a> and team projects.
+					</p>
+				</div>
+			</div>
+			<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
+				<div class="me-auto col-12 col-sm-12 col-md-6 col-lg-4 col-xl-4 order-0 order-sm-0 order-md-1 order-lg-1 order-xl-1">
+					<div class="h1 text-start">What I do</div>
+				</div>
+				<div class="ms-auto col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 order-1 order-sm-1 order-md-0 order-lg-0 order-xl-0">
+					<p style="text-align: justify">
+						I mainly focus on back-end programming, but I also have some experience in front-end. I have used many different programming languages, mostly <b>C/C++</b>, <b>PHP</b>, <b>Python</b>, or <b>JavaScript</b>. The main
+						focus of my work involves the creation of websites and desktop applications. I'm constantly trying to find innovative approaches. I actively seek out fresh styles to ensure originality in every aspect.
+					</p>
+				</div>
+			</div>
+			<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
+				<div class="row justify-content-center pb-3">
+					<div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+						<figure class="text-center">
+							<blockquote class="blockquote">
+								<p>Programming is a puzzle in which you are both the creator and the solver.</p>
+							</blockquote>
+							<figcaption class="blockquote-footer">
+								<cite title="Thought food">A thought I keep reminding myself of.</cite>
+							</figcaption>
+						</figure>
 					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Nix/NixOS</span>
-							<span class="h6 mb-0 text-muted float-end">Advanced</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 75%"></div>
-						</div>
-					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">C/C++</span>
-							<span class="h6 mb-0 text-muted float-end">Intermediate</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 60%"></div>
-						</div>
-					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Python</span>
-							<span class="h6 mb-0 text-muted float-end">Intermediate</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 55%"></div>
-						</div>
-					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">PHP</span>
-							<span class="h6 mb-0 text-muted float-end">Intermediate</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 50%"></div>
-						</div>
-					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Go</span>
-							<span class="h6 mb-0 text-muted float-end">Beginner</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 25%"></div>
-						</div>
-					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Webdev<small>(HTML, CSS, SQL, Javascript)</small></span>
-							<span class="h6 mb-0 text-muted float-end">Advanced</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 70%"></div>
-						</div>
-					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Software Architecture</span>
-							<span class="h6 mb-0 text-muted float-end">Advanced</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 70%"></div>
+				</div>
+			</div>
+			<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
+				<div class="row justify-content-center pb-3">
+					<div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+						<div class="h4 text-center border-2 border-bottom border-warning pb-1 mb-4">Education</div>
+						<div class="ps-5 education-ul">
+							<ul class="list-unstyled ps-5">
+								<li>
+									<p>
+										UTB FAI
+										<span class="text-muted text-small">
+											2025-2027<br />
+											Tomas Bata University in Zlin - Faculty of Applied Informatics. Currently studying towards a master's degree.
+										</span>
+									</p>
+								</li>
+								<li>
+									<p>
+										VUT FIT
+										<span class="text-muted text-small">
+											2022-2025<br />
+											Brno Universtiy of Technology - Faculty of Information Technologies. Graduated with Bachelors degree, <em>BSc</em>.
+										</span>
+									</p>
+								</li>
+								<li>
+									<p>
+										OAUH IT<br />
+										<span class="text-muted text-small">
+											2018-2022<br />
+											High school focused on Information Technologies. Finished with a school&NoBreak;-&NoBreak;leaving exam.</span
+										>
+									</p>
+								</li>
+								<li class="pb-2">
+									<p>
+										Cisco NDG Linux Essentials
+										<span class="text-muted text-small"> Linux course by Cisco. Acquired during high-school. </span>
+									</p>
+								</li>
+								<li class="pb-2">
+									<p>
+										edhouse python course
+										<span class="text-muted text-small"> Python course organized by edhouse in Uherské Hradiště for high school students. </span>
+									</p>
+								</li>
+								<li>
+									<p>
+										Latvian Quantum Initiative workshop
+										<span class="text-muted text-small">
+											Day-long workshop focused on making games with python using quantum concepts, lead by Assoc. Prof. Abuzer Yakaryilmaz.<a href="certificates/python-quantum-hrubos.pdf" target="_blank"
+												><sup><iconify-icon icon="ri:verified-badge-fill"></iconify-icon></sup
+											></a>
+										</span>
+									</p>
+								</li>
+							</ul>
 						</div>
 					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Agile development</span>
-							<span class="h6 mb-0 text-muted float-end">Intermediate</span>
-						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 40%"></div>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+						<div class="h4 text-center border-2 border-bottom border-warning pb-1 mb-4">Past work experience</div>
+						<div class="ps-5 experience-ul">
+							<ul class="list-unstyled ps-5">
+								<li>
+									<p>
+										Lussk<br />
+										<span class="text-muted text-small">
+											<b>Web Developer & E-commerce Administrator</b><br />
+											Developed and maintained websites using HTML, CSS and JavaScript. Managed the company's e-shop and provided technical support.</span
+										>
+									</p>
+								</li>
+								<li>
+									<p>
+										ImperialMedia<br />
+										<span class="text-muted text-small">
+											<b>Apprenticeship</b><br />
+											Focused on web back-end development in PHP. Developed Wordpress plugin for generating xml from WooCommerce product data.</span
+										>
+									</p>
+								</li>
+
+								<li class="pb-2">
+									<p>
+										Vlado design
+										<span class="text-muted text-small">
+											<b>Part time job</b><br />
+											Worked with the Drupal CMS. Web design in pure HTML and CSS. Also as graphic designer (Photoshop, InDesign).
+										</span>
+									</p>
+								</li>
+								<li>
+									<p>
+										Freelance
+										<span class="text-muted text-small">
+											Many different projects including complex web systems, microsites, applications and more. See <a href="#projects">My recent projects</a> section on this site for more info.
+										</span>
+									</p>
+								</li>
+								<li>
+									<p>
+										Lecturer
+										<span class="text-muted text-small"> Taught a 6-month Python course for beginners and a week-long crash course for Java. Developed my own teaching materials and excercises. </span>
+									</p>
+								</li>
+							</ul>
 						</div>
 					</div>
-					<div class="row pb-2">
-						<div class="d-inline-block">
-							<span class="h6 mb-0">Software testing</span>
-							<span class="h6 mb-0 text-muted float-end">Beginner</span>
+					<div class="col-12 col-sm-12 col-md-12 col-lg-4 col-xl-4">
+						<div class="h4 text-center border-2 border-bottom border-warning pb-1 mb-4">Skills</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Nix/NixOS</span>
+								<span class="h6 mb-0 text-muted float-end">Advanced</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 75%"></div>
+							</div>
 						</div>
-						<div class="progress ms-2 me-2">
-							<div class="progress-value" style="width: 30%"></div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">C/C++</span>
+								<span class="h6 mb-0 text-muted float-end">Intermediate</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 60%"></div>
+							</div>
 						</div>
-					</div>
-					<!--div class="row pb-2">
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Python</span>
+								<span class="h6 mb-0 text-muted float-end">Intermediate</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 55%"></div>
+							</div>
+						</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">PHP</span>
+								<span class="h6 mb-0 text-muted float-end">Intermediate</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 50%"></div>
+							</div>
+						</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Go</span>
+								<span class="h6 mb-0 text-muted float-end">Beginner</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 25%"></div>
+							</div>
+						</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Webdev<small>(HTML, CSS, SQL, Javascript)</small></span>
+								<span class="h6 mb-0 text-muted float-end">Advanced</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 70%"></div>
+							</div>
+						</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Software Architecture</span>
+								<span class="h6 mb-0 text-muted float-end">Advanced</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 70%"></div>
+							</div>
+						</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Agile development</span>
+								<span class="h6 mb-0 text-muted float-end">Intermediate</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 40%"></div>
+							</div>
+						</div>
+						<div class="row pb-2">
+							<div class="d-inline-block">
+								<span class="h6 mb-0">Software testing</span>
+								<span class="h6 mb-0 text-muted float-end">Beginner</span>
+							</div>
+							<div class="progress ms-2 me-2">
+								<div class="progress-value" style="width: 30%"></div>
+							</div>
+						</div>
+						<!--div class="row pb-2">
 						<div class="d-inline-block">
 							<span class="h6 mb-0">English</span>
 							<span class="h6 mb-0 text-muted float-end">Advanced</span>
@@ -420,7 +394,7 @@
 							<div class="progress-value" style="width: 80%"></div>
 						</div>
 					</div-->
-					<!--div class="row pb-2">
+						<!--div class="row pb-2">
 						<div class="d-inline-block">
 							<span class="h6 mb-0">Japanese</span>
 							<span class="h6 mb-0 text-muted float-end">Beginner</span>
@@ -429,211 +403,206 @@
 							<div class="progress-value" style="width: 10%"></div>
 						</div>
 					</div-->
-				</div>
-				<div class="text-center col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
-					<div class="h5">See my <a href="https://www.linkedin.com/in/hruboson/">LinkedIn</a> for more
-						informations about me, <b>my education</b>, <b>past work experience</b>, <b>skills</b> and
-						<b>technologies</b> I have used.
 					</div>
-					<!-- linkedin badges were removed as a service (confirmed by LinkedIn support) -->
-					<!--div class="text-center">
+					<div class="text-center col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12">
+						<div class="h5">
+							See my <a href="https://www.linkedin.com/in/hruboson/">LinkedIn</a> for more informations about me, <b>my education</b>, <b>past work experience</b>, <b>skills</b> and <b>technologies</b> I have used.
+						</div>
+						<!-- linkedin badges were removed as a service (confirmed by LinkedIn support) -->
+						<!--div class="text-center">
 						<div class="badge-base LI-profile-badge" data-locale="cs_CZ" data-size="large" data-theme="dark"
 							data-type="VERTICAL" data-vanity="hruboson" data-version="v1"><a
 								class="badge-base__link LI-simple-link"
 								href="https://cz.linkedin.com/in/hruboson?trk=profile-badge">Ondřej Hruboš</a></div>
 					</div-->
+					</div>
+				</div>
+			</div>
+			<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
+				<div class="col-12 text-center">
+					<div class="h1">Where to find me</div>
+				</div>
+				<div class="row justify-content-center">
+					<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-grid-md text-secondary">
+						<a href="https://www.github.com/hruboson" class="hvr-grow">
+							<img src="img/social-blocks/recolored/github.png" class="d-block w-100" alt="GitHub" />
+						</a>
+					</div>
+					<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-zigzag-md text-secondary">
+						<a href="https://matrix.to/#/@hruboson:mozilla.org" class="hvr-grow">
+							<img src="img/social-blocks/recolored/matrix-icon.png" class="d-block w-100" alt="Matrix.org" />
+						</a>
+					</div>
+				</div>
+				<div class="row justify-content-center">
+					<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-diagonal-stripes-md text-secondary">
+						<a href="https://superspl.at/user/hruboson" class="hvr-grow">
+							<img src="img/social-blocks/recolored/supersplat.png" class="d-block w-100" alt="Supersplat" />
+						</a>
+					</div>
+					<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-dots-md text-secondary">
+						<a href="https://www.reddit.com/user/Shiftoss" class="hvr-grow">
+							<img src="img/social-blocks/recolored/reddit.png" class="d-block w-100" alt="Reddit" />
+						</a>
+					</div>
 				</div>
 			</div>
 		</div>
-		<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
-			<div class="col-12 text-center">
-				<div class="h1">Where to find me</div>
-			</div>
-			<div class="row justify-content-center">
-				<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-grid-md text-secondary">
-					<a href="https://www.github.com/hruboson" class="hvr-grow">
-						<img src="img/social-blocks/recolored/github.png" class="d-block w-100" alt="GitHub">
-					</a>
-				</div>
-				<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-zigzag-md text-secondary">
-					<a href="https://matrix.to/#/@hruboson:mozilla.org" class="hvr-grow">
-						<img src="img/social-blocks/recolored/matrix-icon.png" class="d-block w-100" alt="Matrix.org">
-					</a>
-				</div>
-			</div>
-			<div class="row justify-content-center">
-				<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-diagonal-stripes-md text-secondary">
-					<a href="https://superspl.at/user/hruboson" class="hvr-grow">
-						<img src="img/social-blocks/recolored/supersplat.png" class="d-block w-100" alt="Supersplat">
-					</a>
-				</div>
-				<div class="col-8 col-sm-8 col-md-5 col-lg-3 p-0 m-0 pattern-dots-md text-secondary">
-					<a href="https://www.reddit.com/user/Shiftoss" class="hvr-grow">
-						<img src="img/social-blocks/recolored/reddit.png" class="d-block w-100" alt="Reddit">
-					</a>
-				</div>
-			</div>
-		</div>
-	</div>
 
-	<div class="container pb-2 pt-3" id="projects">
-		<div class="row">
-			<div class="col-12">
-				<div class="h1 text-center">My recent projects</div>
+		<div class="container pb-2 pt-3" id="projects">
+			<div class="row">
+				<div class="col-12">
+					<div class="h1 text-center">My recent projects</div>
+				</div>
 			</div>
 		</div>
-	</div>
 
-	<div class="container">
-		<div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>Memviz</b></h4>
-						<p class="card-text">C memory visualizer and interpreter made in <code>JavaScript</code> using the <code>maxGraph</code> library. Try it out at <a href="https://hrubos.dev/memviz">hrubos.dev/memviz</a> or <a href="https://www.github.com/hruboson/memviz">see the code</a>.
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>Memviz</b></h4>
+							<p class="card-text">
+								C memory visualizer and interpreter made in <code>JavaScript</code> using the <code>maxGraph</code> library. Try it out at <a href="https://hrubos.dev/memviz">hrubos.dev/memviz</a> or
+								<a href="https://www.github.com/hruboson/memviz">see the code</a>.
+							</p>
+						</div>
+						<a href="img/carousel-projects/memviz.png" data-fancybox="gallery" data-caption="Memviz">
+							<img src="img/carousel-projects/memviz.png" class="card-img-bottom" alt="Memviz" />
+						</a>
 					</div>
-					<a href="img/carousel-projects/memviz.png" data-fancybox="gallery" data-caption="Memviz">
-					<img src="img/carousel-projects/memviz.png" class="card-img-bottom" alt="Memviz">
-					</a>
+				</div>
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>ExoEngine</b></h4>
+							<p class="card-text">Opensource 3D graphical engine built with <code>Vulkan</code> API. Made in <code>C++</code>. Visit <a href="https://github.com/hruboson/ExoEngine">GitHub repository</a> to learn more.</p>
+						</div>
+						<a href="img/carousel-projects/exoengine.png" data-fancybox="gallery" data-caption="ExoEngine">
+							<img src="img/carousel-projects/exoengine.png" class="card-img-bottom" alt="ExoEngine" />
+						</a>
+					</div>
 				</div>
 			</div>
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>ExoEngine</b></h4>
-						<p class="card-text">Opensource 3D graphical engine built with
-						<code>Vulkan</code> API. Made in
-						<code>C++</code>. Visit <a href="https://github.com/hruboson/ExoEngine">GitHub repository</a> to learn more.
+			<div class="row">
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>NixOS configuration</b></h4>
+							<p class="card-text">
+								My personal NixOS configuration with lengthy manual ranging from beginner to advanced topics. Currently my daily driver. Visit
+								<a href="https://github.com/hruboson/nixos-conf">github.com/hruboson/nixos-conf</a> to learn more!
+							</p>
+						</div>
+						<a href="img/carousel-projects/nixos.png" data-fancybox="gallery" data-caption="NixOS configuration">
+							<img src="img/carousel-projects/nixos.png" class="card-img-bottom" alt="NixOS" />
+						</a>
 					</div>
-					<a href="img/carousel-projects/exoengine.png" data-fancybox="gallery" data-caption="ExoEngine">
-					<img src="img/carousel-projects/exoengine.png" class="card-img-bottom" alt="ExoEngine">
-					</a>
+				</div>
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>ZETASniffer</b></h4>
+							<p class="card-text">
+								A simple Linux packet sniffer built in <code>C++</code> using the <code>LIBPCAP</code> library. Visit <a href="https://github.com/hruboson/ZETASniffer">GitHub repository</a> to learn more.
+							</p>
+						</div>
+						<a href="img/carousel-projects/zetasniffer-shorter.png" data-fancybox="gallery" data-caption="ZETASniffer">
+							<img src="img/carousel-projects/zetasniffer-shorter.png" class="card-img-bottom" alt="ZETASniffer" />
+						</a>
+					</div>
 				</div>
 			</div>
-		</div>
-		<div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>NixOS configuration</b></h4>
-						<p class="card-text">
-						My personal NixOS configuration with lengthy manual ranging from beginner to advanced topics. Currently my daily driver. Visit <a href="https://github.com/hruboson/nixos-conf">github.com/hruboson/nixos-conf</a> to learn more!
-						</p>
+			<div class="row">
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>Chameleon build</b></h4>
+							<p class="card-text">
+								My current keyboard. A Grid Ortho keyboard designed by <a href="https://github.com/TweetyDaBird/Fat-Chameleon">TweetyDaBird</a> (<a href="https://lectronz.com/stores/tweetys-wild-thinking">shop</a>). See my
+								QMK keymap at <a href="https://github.com/hruboson/chameleon-config">github.com/hruboson/chameleon-config</a>.
+							</p>
+						</div>
+						<a href="img/carousel-projects/chameleon.png" data-fancybox="gallery" data-caption="Chameleon">
+							<img src="img/carousel-projects/chameleon.png" class="card-img-bottom" alt="Chameleon" />
+						</a>
 					</div>
-					<a href="img/carousel-projects/nixos.png" data-fancybox="gallery" data-caption="NixOS configuration">
-						<img src="img/carousel-projects/nixos.png" class="card-img-bottom" alt="NixOS">
-					</a>
+				</div>
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>Lily58 Pro build</b></h4>
+							<p class="card-text">
+								Formerly my daily driver. A 6×4+4keys column-staggered split keyboard. See my QMK configuration at <a href="https://github.com/hruboson/lily58pro-config">github.com/hruboson/lily58pro-config</a>
+							</p>
+						</div>
+						<a href="img/carousel-projects/lily58pro.png" data-fancybox="gallery" data-caption="Lily58 Pro">
+							<img src="img/carousel-projects/lily58pro.png" class="card-img-bottom" alt="Lily58 Pro" />
+						</a>
+					</div>
 				</div>
 			</div>
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>ZETASniffer</b></h4>
-						<p class="card-text">
-							A simple Linux packet sniffer built in <code>C++</code> using the <code>LIBPCAP</code> library.
-							Visit <a href="https://github.com/hruboson/ZETASniffer">GitHub repository</a> to learn more.
-						</p>
+			<div class="row">
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>R0B1E</b></h4>
+							<p class="card-text">
+								Tiny adventure game made at <a href="https://visitzlin.eu/kalendar-akci/game-jam-zlin">Game Jam Zlín 2026</a>. Play as a small robot R0b1e and uncover mistery in a dystopian world. Download at
+								<a href="https://shiftoss.itch.io/r0b1e">Itch.io</a>.
+							</p>
+						</div>
+						<a href="img/carousel-projects/r0b1e.png" data-fancybox="gallery" data-caption="R0B1E">
+							<img src="img/carousel-projects/r0b1e.png" class="card-img-bottom" alt="R0b1e" />
+						</a>
 					</div>
-					<a href="img/carousel-projects/zetasniffer-shorter.png" data-fancybox="gallery" data-caption="ZETASniffer">
-						<img src="img/carousel-projects/zetasniffer-shorter.png" class="card-img-bottom" alt="ZETASniffer">
-					</a>
+				</div>
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>WordPunk</b></h4>
+							<p class="card-text">
+								Typing game made in <code>Unity</code>. Fight your way through different quotes from famous people. Will you stand your ground? Download at <a href="https://shiftoss.itch.io/wordpunk">Itch.io</a>.
+							</p>
+						</div>
+						<a href="img/carousel-projects/wordpunk.png" data-fancybox="gallery" data-caption="WordPunk">
+							<img src="img/carousel-projects/wordpunk.png" class="card-img-bottom" alt="WordPunk" />
+						</a>
+					</div>
 				</div>
 			</div>
-		</div>
-		<div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>Chameleon build</b></h4>
-						<p class="card-text">
-						My current keyboard. A Grid Ortho keyboard designed by <a href="https://github.com/TweetyDaBird/Fat-Chameleon">TweetyDaBird</a> (<a href="https://lectronz.com/stores/tweetys-wild-thinking">shop</a>). See my QMK keymap at <a href="https://github.com/hruboson/chameleon-config">github.com/hruboson/chameleon-config</a>.
-						</p>
+			<div class="row">
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>RKO</b></h4>
+							<p class="card-text">Online learning and exam application for a local fishing club. Made with <code>PHP</code> framework <code>CodeIgniter</code>. See more at <a href="https://rko.tode.cz">rko.tode.cz</a>.</p>
+						</div>
+						<a href="img/carousel-projects/rko.png" data-fancybox="gallery" data-caption="RKO">
+							<img src="img/carousel-projects/rko.png" class="card-img-bottom" alt="RKO" />
+						</a>
 					</div>
-					<a href="img/carousel-projects/chameleon.png" data-fancybox="gallery" data-caption="Chameleon">
-						<img src="img/carousel-projects/chameleon.png" class="card-img-bottom" alt="Chameleon">
-					</a>
 				</div>
-			</div>
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>Lily58 Pro build</b></h4>
-						<p class="card-text">
-							Formerly my daily driver. A 6×4+4keys column-staggered split keyboard. See my QMK configuration at <a href="https://github.com/hruboson/lily58pro-config">github.com/hruboson/lily58pro-config</a>
-						</p>
+				<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
+					<div class="card text-bg-dark project-card h-100 w-100">
+						<div class="card-body">
+							<h4 class="card-title project-title"><b>KAFOCAR</b></h4>
+							<p class="card-text">
+								Microsite for a tire company so customers can find information easily. Made with <code>Bootstrap</code> and other <code>CSS</code> libraries. Visit
+								<a href="https://www.pneumatikyzlin.cz">www.pneumatikyzlin.cz</a>.
+							</p>
+						</div>
+						<a href="img/carousel-projects/kafocar.png" data-fancybox="gallery" data-caption="KAFOCAR">
+							<img src="img/carousel-projects/kafocar.png" class="card-img-bottom" alt="KAFOCAR" />
+						</a>
 					</div>
-					<a href="img/carousel-projects/lily58pro.png" data-fancybox="gallery" data-caption="Lily58 Pro">
-						<img src="img/carousel-projects/lily58pro.png" class="card-img-bottom" alt="Lily58 Pro">
-					</a>
-				</div>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>R0B1E</b></h4>
-						<p class="card-text">
-							Tiny adventure game made at <a href="https://visitzlin.eu/kalendar-akci/game-jam-zlin">Game Jam Zlín 2026</a>. Play as a small robot R0b1e and uncover mistery in a dystopian world. Download at <a href="https://shiftoss.itch.io/r0b1e">Itch.io</a>.
-						</p>
-					</div>
-					<a href="img/carousel-projects/r0b1e.png" data-fancybox="gallery" data-caption="R0B1E">
-						<img src="img/carousel-projects/r0b1e.png" class="card-img-bottom" alt="R0b1e">
-					</a>
-				</div>
-			</div>
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>WordPunk</b></h4>
-						<p class="card-text">
-							Typing game made in <code>Unity</code>. Fight your way through different quotes from famous people.
-							Will you stand your ground? Download at 
-							<a href="https://shiftoss.itch.io/wordpunk">Itch.io</a>.
-						</p>
-					</div>
-					<a href="img/carousel-projects/wordpunk.png" data-fancybox="gallery" data-caption="WordPunk">
-						<img src="img/carousel-projects/wordpunk.png" class="card-img-bottom" alt="WordPunk">
-					</a>
-				</div>
-			</div>
-		</div>
-		<div class="row">
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>RKO</b></h4>
-						<p class="card-text">
-							Online learning and exam application for a local fishing club.
-							Made with <code>PHP</code> framework <code>CodeIgniter</code>.
-							See more at <a href="https://rko.tode.cz">rko.tode.cz</a>.
-						</p>
-					</div>
-					<a href="img/carousel-projects/rko.png" data-fancybox="gallery" data-caption="RKO">
-						<img src="img/carousel-projects/rko.png" class="card-img-bottom" alt="RKO">
-					</a>
-				</div>
-			</div>
-			<div class="col-xs-12 col-sm-12 col-md-12 col-lg-6 col-6 pb-4">
-				<div class="card text-bg-dark project-card h-100 w-100">
-					<div class="card-body">
-						<h4 class="card-title project-title"><b>KAFOCAR</b></h4>
-						<p class="card-text">
-							Microsite for a tire company so customers can find information easily.
-							Made with <code>Bootstrap</code> and other <code>CSS</code> libraries.
-							Visit <a href="https://www.pneumatikyzlin.cz">www.pneumatikyzlin.cz</a>.
-						</p>
-					</div>
-					<a href="img/carousel-projects/kafocar.png" data-fancybox="gallery" data-caption="KAFOCAR">
-						<img src="img/carousel-projects/kafocar.png" class="card-img-bottom" alt="KAFOCAR">
-					</a>
 				</div>
 			</div>
 		</div>
-	</div>
 
-	<!-- slick carousel -->
-	<!--div class="container-fluid w-100 px-0 bg-secondary" id="projects">
+		<!-- slick carousel -->
+		<!--div class="container-fluid w-100 px-0 bg-secondary" id="projects">
 		<div class="projects px-0 mx-0">
 			<div>
 				<div class="row text-black d-flex flex-wrap align-items-center">
@@ -823,56 +792,50 @@
 			});    
 		</script-->
 
-	<div class="container">
-		<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
-			<div class="col-12 mb-3 text-center">
-				<div class="h1">Contact me</div>
-			</div>
-			<div class="col-12">
-				<div class="row d-flex justify-content-center">
-					<div class="col-12 col-sm-12 col-md-6 col-lg-4 align-items-stretch hvr-bob">
-						<div class="card text-bg-dark mb-3 text-center border-warning ">
-							<div class="card-header h2">Email</div>
-							<div class="card-body">
-								<div class="p">
-									<i>Send an email to </i><br>
-									<b>hruboson@gmail.com</b><br>
+		<div class="container">
+			<div class="row pb-3 pb-sm-3 pb-md-5 pb-lg-5 pt-1 pt-sm-1 pt-md-5 pt-lg-5">
+				<div class="col-12 mb-3 text-center">
+					<div class="h1">Contact me</div>
+				</div>
+				<div class="col-12">
+					<div class="row d-flex justify-content-center">
+						<div class="col-12 col-sm-12 col-md-6 col-lg-4 align-items-stretch hvr-bob">
+							<div class="card text-bg-dark mb-3 text-center border-warning">
+								<div class="card-header h2">Email</div>
+								<div class="card-body">
+									<div class="p">
+										<i>Send an email to </i><br />
+										<b>hruboson@gmail.com</b><br />
+									</div>
 								</div>
-							</div>
-							<div class="card-footer">
-								<a href="mailto:hruboson@gmail.com"><button class="btn btn-warning">Send
-										Email</button></a>
+								<div class="card-footer">
+									<a href="mailto:hruboson@gmail.com"><button class="btn btn-warning">Send Email</button></a>
+								</div>
 							</div>
 						</div>
-					</div>
-					<div class="col-12 col-sm-12 col-md-6 col-lg-4 d-flex align-items-stretch hvr-bob">
-						<div class="card text-bg-dark mb-3 text-center border-warning">
-							<div class="card-header h2">Socials</div>
-							<div class="card-body">
-								<div class="p">
-									Send me a message on any of my socials.
+						<div class="col-12 col-sm-12 col-md-6 col-lg-4 d-flex align-items-stretch hvr-bob">
+							<div class="card text-bg-dark mb-3 text-center border-warning">
+								<div class="card-header h2">Socials</div>
+								<div class="card-body">
+									<div class="p">Send me a message on any of my socials.</div>
 								</div>
-							</div>
-							<div class="card-footer">
-								<a href="https://matrix.to/#/@hruboson:mozilla.org"><button 
-										class="btn btn-warning mb-2 mb-sm-2 mb-md-0 mb-lg-0">Matrix</button></a>
-								<a href="https://www.linkedin.com/in/hruboson/"><button
-										class="btn btn-warning mb-2 mb-sm-2 mb-md-0 mb-lg-0">LinkedIn</button></a>
-								<a href="https://www.reddit.com/user/Shiftoss"><button
-										class="btn btn-warning mb-2 mb-sm-2 mb-md-0 mb-lg-0">Reddit</button></a>
+								<div class="card-footer">
+									<a href="https://matrix.to/#/@hruboson:mozilla.org"><button class="btn btn-warning mb-2 mb-sm-2 mb-md-0 mb-lg-0">Matrix</button></a>
+									<a href="https://www.linkedin.com/in/hruboson/"><button class="btn btn-warning mb-2 mb-sm-2 mb-md-0 mb-lg-0">LinkedIn</button></a>
+									<a href="https://www.reddit.com/user/Shiftoss"><button class="btn btn-warning mb-2 mb-sm-2 mb-md-0 mb-lg-0">Reddit</button></a>
+								</div>
 							</div>
 						</div>
 					</div>
 				</div>
 			</div>
 		</div>
-	</div>
-	<footer class="d-flex flex-wrap justify-content-between align-items-center py-3 bg-dark-grey">
-		<div class="col-12 col-sm-12 col-md-4 col-lg-6 ps-0 ps-sm-0 ps-md-5 ps-lg-5 text-center">
-			<span>&copy; 2026 Ondřej Hruboš</span>&nbsp;<a rel="license"
-				href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Licence Creative Commons"
-					style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a><br />
-			<!--span
+		<footer class="d-flex flex-wrap justify-content-between align-items-center py-3 bg-dark-grey">
+			<div class="col-12 col-sm-12 col-md-4 col-lg-6 ps-0 ps-sm-0 ps-md-5 ps-lg-5 text-center">
+				<span>&copy; 2026 Ondřej Hruboš</span>&nbsp;<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"
+					><img alt="Licence Creative Commons" style="border-width: 0" src="https://i.creativecommons.org/l/by-sa/4.0/80x15.png" /></a
+				><br />
+				<!--span
 				xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/InteractiveResource" property="dct:title"
 				rel="dct:type">Ondřej Hruboš website porftolio</span>, jehož autorem je <a xmlns:cc="http://creativecommons.org/ns#"
 				href="https://github.com/hruboson" property="cc:attributionName" rel="cc:attributionURL">Ondřej Hruboš</a>, podléhá
@@ -880,105 +843,105 @@
 				licenci 4.0 Mezinárodní </a>.<br />Vytvořeno na základě tohoto díla: <a xmlns:dct="http://purl.org/dc/terms/"
 				href="https://github.com/hruboson/hruboson.github.io"
 				rel="dct:source">https://github.com/hruboson/hruboson.github.io</a-->
-		</div>
-		<div class="col-12 col-sm-12 col-md-8 col-lg-6 text-center d-flex">
-			<ul class="nav list-unstyled pe-0 pe-sm-0 pe-md-5 pe-lg-5 mx-auto">
-				{<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span>
-				<li class="nav-item ps-0 ps-sm-2 ps-md-2 ps-lg-2 ps-xl-2 pe-2">
-					<a class="" href="https://www.github.com/hruboson">
-						<iconify-icon icon="ri:github-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://www.linkedin.com/in/hruboson/">
-						<iconify-icon icon="ri:linkedin-box-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://www.reddit.com/user/Shiftoss">
-						<iconify-icon icon="ri:reddit-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a rel="me" href="https://techhub.social/@hruboson">
-						<iconify-icon icon="ri:mastodon-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://superspl.at/user/hruboson">
-						<iconify-icon icon="ri:box-3-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://pcpartpicker.com/b/t4K323">
-						<iconify-icon icon="ph:desktop-tower-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://monkeytype.com/profile/shiftoss">
-						<iconify-icon icon="bi:keyboard-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://osu.ppy.sh/users/9168943">
-						<iconify-icon icon="ri:record-circle-line" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://humanbenchmark.com/users/61a7ac257487eb00082f3ec8">
-						<iconify-icon icon="ri:flashlight-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="https://www.csfd.cz/uzivatel/892394-shiftoss/o-mne/">
-						<iconify-icon icon="at-icons:film" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item pe-2">
-					<a class="" href="http://tonedeaftest.com/results?r=P166FD79">
-						<iconify-icon icon="ri:music-2-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
-					<a class="" href="https://www.16personalities.com/profiles/5dfe1eb7a682f">
-						<iconify-icon icon="ri:user-fill" class="lh-25"></iconify-icon>
-					</a>
-				</li>
-				<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
-					<a class="" href="https://www.youtube.com/channel/UCwCQ4LQ-gt0uQWHXE1Zf_rA" target="_blank">
-						<img src="img/drone-icon.ico" alt="D" style="height: 20px;">
-					</a>
-				</li>
-				<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span>}
-			</ul>
-		</div>
-	</footer>
+			</div>
+			<div class="col-12 col-sm-12 col-md-8 col-lg-6 text-center d-flex">
+				<ul class="nav list-unstyled pe-0 pe-sm-0 pe-md-5 pe-lg-5 mx-auto">
+					{<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span>
+					<li class="nav-item ps-0 ps-sm-2 ps-md-2 ps-lg-2 ps-xl-2 pe-2">
+						<a class="" href="https://www.github.com/hruboson">
+							<iconify-icon icon="ri:github-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://www.linkedin.com/in/hruboson/">
+							<iconify-icon icon="ri:linkedin-box-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://www.reddit.com/user/Shiftoss">
+							<iconify-icon icon="ri:reddit-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a rel="me" href="https://techhub.social/@hruboson">
+							<iconify-icon icon="ri:mastodon-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://superspl.at/user/hruboson">
+							<iconify-icon icon="ri:box-3-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://pcpartpicker.com/b/t4K323">
+							<iconify-icon icon="ph:desktop-tower-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://monkeytype.com/profile/shiftoss">
+							<iconify-icon icon="bi:keyboard-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://osu.ppy.sh/users/9168943">
+							<iconify-icon icon="ri:record-circle-line" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://humanbenchmark.com/users/61a7ac257487eb00082f3ec8">
+							<iconify-icon icon="ri:flashlight-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="https://www.csfd.cz/uzivatel/892394-shiftoss/o-mne/">
+							<iconify-icon icon="at-icons:film" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item pe-2">
+						<a class="" href="http://tonedeaftest.com/results?r=P166FD79">
+							<iconify-icon icon="ri:music-2-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
+						<a class="" href="https://www.16personalities.com/profiles/5dfe1eb7a682f">
+							<iconify-icon icon="ri:user-fill" class="lh-25"></iconify-icon>
+						</a>
+					</li>
+					<li class="nav-item ps-0 ps-sm-0 ps-md-0 ps-lg-0 pe-0 pe-sm-2 pe-md-2 pe-lg-2">
+						<a class="" href="https://www.youtube.com/channel/UCwCQ4LQ-gt0uQWHXE1Zf_rA" target="_blank">
+							<img src="img/drone-icon.ico" alt="D" style="height: 20px" />
+						</a>
+					</li>
+					<span class="d-block d-sm-block d-md-none d-lg-none">&nbsp;</span
+					>}
+				</ul>
+			</div>
+		</footer>
 
-	<!-- libraries scripts -->
-	<script type="text/javascript" src="lib/jquery/jquery-3.6.3.min.js"></script>
-	<script type="text/javascript" src="lib/slick-1.8.1/slick/slick.min.js"></script>
-	<script type="text/javascript" src="lib/bootstrap/dist/js/bootstrap.min.js"></script>
-	<script type="text/javascript">
-		Fancybox.bind("[data-fancybox]", {
-			theme: "dark",
-			Carousel: {
-				Toolbar: {
-					absolute: false,
-					display: {
-						left: [""],
-						middle: ["counter"],
-						right: ["toggleFull", "close"],
+		<!-- libraries scripts -->
+		<script type="text/javascript" src="lib/jquery/jquery-3.6.3.min.js"></script>
+		<script type="text/javascript" src="lib/slick-1.8.1/slick/slick.min.js"></script>
+		<script type="text/javascript" src="lib/bootstrap/dist/js/bootstrap.min.js"></script>
+		<script type="text/javascript">
+			Fancybox.bind("[data-fancybox]", {
+				theme: "dark",
+				Carousel: {
+					Toolbar: {
+						absolute: false,
+						display: {
+							left: [""],
+							middle: ["counter"],
+							right: ["toggleFull", "close"],
+						},
+					},
+					Thumbs: {
+						type: "classic",
 					},
 				},
-				Thumbs: {
-					type: "classic",
-				},
-			},
-		});
-	</script>
+			});
+		</script>
 
-	<!-- custom js -->
-	<script type="text/javascript" src="js/main.js"></script>
-</body>
-
+		<!-- custom js -->
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
 </html>
